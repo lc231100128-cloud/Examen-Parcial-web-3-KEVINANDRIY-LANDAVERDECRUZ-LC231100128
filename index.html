@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Examen Parcial Web 3 — Kevin Landaverde</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <meta name="author" content="Kevin Andriy Landaverde Cruz">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>🎓 Examen Parcial Web 3</h1>
+      <nav aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#gamificacion">Gamificación</a></li>
+          <li><a href="#bases-datos">Bases de Datos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="section hero" aria-labelledby="titulo-inicio">
+      <div class="container grid-2">
+        <article>
+          <h2 id="titulo-inicio">Proyecto Web — HTML5, CSS3 y Multimedia</h2>
+          <p>Proyecto desarrollado para la asignatura <strong>Generación de Contenido Multimedia</strong>. Incluye multimedia, una infografía sobre bases de datos y un componente de gamificación integrado.</p>
+
+          <ul class="meta-list">
+            <li><strong>Estudiante:</strong> Kevin Andriy Landaverde Cruz</li>
+            <li><strong>Carné:</strong> LC231100128</li>
+            <li><strong>Asignatura:</strong> Generación de Contenido Multimedia</li>
+            <li><strong>Docente:</strong> Ing. Guillermo A. Pérez Mancía</li>
+          </ul>
+        </article>
+
+        <figure class="hero-media" aria-hidden="false">
+          <!-- Video incrustado (YouTube) como pide el parcial -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/GpcaJQ40q1Y?si=bySxeYaGbNNt0Xxg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>Video de introducción (embebido).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GAMIFICACIÓN - Memory integrado -->
+    <section id="gamificacion" class="section" aria-labelledby="titulo-gamificacion">
+      <h2 id="titulo-gamificacion">Gamificación — Juego de Parejas (Memory)</h2>
+      <p class="lead">Encuentra todas las parejas antes de que pase el tiempo. Juego implementado con HTML/JS integrado en este archivo (sin dependencias externas).</p>
+
+      <article class="game-card" aria-labelledby="game-title">
+        <h3 id="game-title">Memory Game — Modo fácil / difícil</h3>
+
+        <div class="game-stats">
+          <div>Movimientos: <span id="moves">0</span></div>
+          <div>Tiempo: <span id="timer">00:00</span></div>
+          <div>Parejas: <span id="matches">0</span>/<span id="totalPairs">8</span></div>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Tablero de memory"></div>
+
+        <div class="game-controls">
+          <button id="startBtn" class="btn">🔁 Reiniciar</button>
+          <button id="easyBtn" class="btn btn-ghost">Fácil</button>
+          <button id="hardBtn" class="btn btn-ghost">Difícil</button>
+        </div>
+
+        <div id="gameMessage" class="game-message" aria-live="polite"></div>
+      </article>
+    </section>
+
+    <!-- BASES DE DATOS (infografía) -->
+    <section id="bases-datos" class="section" aria-labelledby="titulo-bases">
+      <h2 id="titulo-bases">Infografía — El Mundo de las Bases de Datos</h2>
+      <p>Infografía creada por el estudiante; debe incluir los contenidos solicitados por la actividad 4.</p>
+
+      <article class="infografia">
+        <!-- PDF incrustado (coloca assets/infografia_bbdd.pdf en tu carpeta assets) -->
+        <figure>
+          <iframe src="assets/infografia_bbdd.pdf" title="Infografía Bases de Datos" loading="lazy"></iframe>
+          <figcaption>Infografía: ¿Qué es una base de datos?, tipos, modelo relacional, SQL vs NoSQL, motores, ciclo de vida y ejemplos.</figcaption>
+        </figure>
+
+        <p class="download">
+          <a href="assets/infografia_bbdd.pdf" target="_blank" rel="noopener" class="download-btn">⬇️ Abrir/Descargar infografía (PDF)</a>
+        </p>
+      </article>
+    </section>
+
+    <!-- Multimedia local demostrativa -->
+    <section id="multimedia" class="section" aria-labelledby="titulo-multimedia">
+      <h2 id="titulo-multimedia">Multimedia — Ejemplos</h2>
+      <div class="media-grid">
+        <figure>
+          <video controls width="100%" poster="assets/video_preview.jpg">
+            <source src="assets/sample_video.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta <code>&lt;video&gt;</code>.
+          </video>
+          <figcaption>Video local de demostración.</figcaption>
+        </figure>
+
+        <figure>
+          <audio controls>
+            <source src="assets/sample_audio.mp3" type="audio/mpeg">
+            Tu navegador no soporta la etiqueta <code>&lt;audio&gt;</code>.
+          </audio>
+          <figcaption>Audio local de demostración.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+      <article class="contact">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>Nombre
+            <input type="text" id="contactName" name="name" required placeholder="Tu nombre completo">
+          </label>
+
+          <label>Email
+            <input type="email" id="contactEmail" name="email" required placeholder="correo@ejemplo.com">
+          </label>
+
+          <label>Mensaje
+            <textarea id="contactMsg" name="message" required placeholder="Escribe tu mensaje..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">📤 Enviar</button>
+            <div id="contactSuccess" class="success" role="status" hidden>✅ Mensaje enviado (simulado)</div>
+          </div>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> — Kevin Andriy Landaverde Cruz · LC231100128</div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">🐙</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JS: Memory Game (inline, completo) ===== -->
+  <script>
+  (function(){
+    // Elementos
+    const board = document.getElementById('board');
+    const movesSpan = document.getElementById('moves');
+    const matchesSpan = document.getElementById('matches');
+    const timerSpan = document.getElementById('timer');
+    const messageBox = document.getElementById('gameMessage');
+    const startBtn = document.getElementById('startBtn');
+    const easyBtn = document.getElementById('easyBtn');
+    const hardBtn = document.getElementById('hardBtn');
+    const totalPairsSpan = document.getElementById('totalPairs');
+    let timerInterval = null;
+
+    // Emojis / símbolos para cartas
+    const EMOJIS_EASY = ['🍎','🍌','🍇','🍓','🍑','🍍','🥝','🍉']; // 8 pares
+    const EMOJIS_HARD = ['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🐨','🐯','🦁','🐸']; // 12 pares
+
+    // Estado
+    let deck = [];
+    let first = null;
+    let second = null;
+    let lockBoard = false;
+    let moves = 0;
+    let matches = 0;
+    let totalPairs = 8;
+    let seconds = 0;
+    let currentMode = 'easy';
+
+    function formatTime(s){ const mm = String(Math.floor(s/60)).padStart(2,'0'); const ss = String(s%60).padStart(2,'0'); return mm + ':' + ss; }
+    function startTimer(){ clearInterval(timerInterval); seconds = 0; timerSpan.textContent = formatTime(seconds); timerInterval = setInterval(()=>{ seconds++; timerSpan.textContent = formatTime(seconds); },1000); }
+    function stopTimer(){ clearInterval(timerInterval); }
+
+    function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
+    function buildDeck(symbols){
+      const arr = [];
+      symbols.forEach(s => { arr.push({s, id: crypto.getRandomValues(new Uint32Array(1))[0]}); arr.push({s, id: crypto.getRandomValues(new Uint32Array(1))[0]}); });
+      return shuffle(arr);
+    }
+
+    function render(){
+      board.innerHTML = '';
+      board.style.setProperty('--cols', totalPairs <= 8 ? 4 : 6);
+      deck.forEach(card => {
+        const btn = document.createElement('button');
+        btn.className = 'card';
+        btn.setAttribute('data-symbol', card.s);
+        btn.innerHTML = '<div class="front">?</div><div class="back">'+card.s+'</div>';
+        btn.addEventListener('click', ()=> onClickCard(btn));
+        board.appendChild(btn);
+      });
+    }
+
+    function resetSelection(){ first = null; second = null; lockBoard = false; }
+
+    function onClickCard(btn){
+      if (lockBoard) return;
+      if (btn === first) return;
+      btn.classList.add('flipped');
+      if (!first){ first = btn; return; }
+      second = btn;
+      moves++; movesSpan.textContent = moves;
+      const a = first.dataset.symbol, b = second.dataset.symbol;
+      if (a === b){
+        first.disabled = true; second.disabled = true;
+        first.classList.add('matched'); second.classList.add('matched');
+        matches++; matchesSpan.textContent = matches;
+        resetSelection();
+        checkWin();
+      } else {
+        lockBoard = true;
+        setTimeout(()=>{ first.classList.remove('flipped'); second.classList.remove('flipped'); resetSelection(); }, 700);
+      }
+    }
+
+    function checkWin(){
+      if (matches === totalPairs){
+        stopTimer();
+        messageBox.textContent = `🎉 ¡Felicidades! Completaste en ${moves} movimientos y ${formatTime(seconds)}.`;
+      }
+    }
+
+    function init(mode='easy'){
+      stopTimer();
+      messageBox.textContent = '';
+      moves = 0; matches = 0;
+      movesSpan.textContent = moves; matchesSpan.textContent = matches;
+      currentMode = mode;
+      if (mode === 'easy'){ totalPairs = 8; deck = buildDeck(EMOJIS_EASY.slice(0,totalPairs)); }
+      else { totalPairs = 12; deck = buildDeck(EMOJIS_HARD.slice(0,totalPairs)); }
+      totalPairsSpan.textContent = totalPairs;
+      render();
+      resetSelection();
+      startTimer();
+    }
+
+    // Eventos
+    startBtn.addEventListener('click', ()=> init(currentMode));
+    easyBtn.addEventListener('click', ()=> init('easy'));
+    hardBtn.addEventListener('click', ()=> init('hard'));
+
+    // Iniciar por defecto
+    init('easy');
+
+    // Accesibilidad: tecla R reinicia
+    document.addEventListener('keydown', (e)=>{ if (e.key.toLowerCase()==='r') init(currentMode); });
+
+    // Contact form (simulado)
+    const contactForm = document.getElementById('contactForm');
+    const contactSuccess = document.getElementById('contactSuccess');
+    contactForm.addEventListener('submit',(ev)=>{ ev.preventDefault(); contactSuccess.hidden = false; contactForm.reset(); setTimeout(()=> contactSuccess.hidden = true,4000); });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+  </script>
+</body>
+</html>
